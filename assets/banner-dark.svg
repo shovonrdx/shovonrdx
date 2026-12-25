@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Shovon — Android Modding, Custom ROMs, PC Hardware, AI &amp; Automation">
+  <defs>
+    <linearGradient id="bgDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#111524"/>
+    </linearGradient>
+
+    <radialGradient id="glowViolet" cx="18%" cy="20%" r="55%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#7c3aed" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="85%" cy="78%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa"/>
+      <stop offset="50%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+
+    <linearGradient id="cardStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="lineGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.8"/>
+    </linearGradient>
+
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8b949e" fill-opacity="0.16"/>
+    </pattern>
+
+    <clipPath id="roundedClip">
+      <rect x="0" y="0" width="1200" height="300" rx="16" ry="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Background -->
+    <rect width="1200" height="300" fill="url(#bgDark)"/>
+    <rect width="1200" height="300" fill="url(#dotGrid)"/>
+    <rect width="1200" height="300" fill="url(#glowViolet)"/>
+    <rect width="1200" height="300" fill="url(#glowEmerald)"/>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentBar)"/>
+
+    <!-- Left Content Column -->
+    <!-- Status Pill -->
+    <rect x="64" y="44" width="248" height="28" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="82" cy="58" r="4" fill="#34d399"/>
+    <text x="95" y="62" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600" fill="#c9d1d9" letter-spacing="0.4">DHAKA, BANGLADESH · BUILDER</text>
+
+    <!-- Main Name -->
+    <text x="64" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" fill="#f0f6fc" letter-spacing="-1.2">Shovon</text>
+
+    <!-- Accent Underline -->
+    <rect x="64" y="148" width="96" height="4" rx="2" fill="url(#accentBar)"/>
+
+    <!-- Tagline -->
+    <text x="64" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="500" fill="#c9d1d9">Android Modding &amp; Custom ROMs · PC Systems · AI Automation</text>
+
+    <!-- Sub-caption -->
+    <text x="64" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#8b949e">Engineering self-hosted tools, low-level Android tweaks, and intelligent workflows.</text>
+
+    <!-- Compact Domain Chips -->
+    <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="600">
+      <rect x="64" y="238" width="126" height="28" rx="7" fill="#1b1530" stroke="#7c3aed" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="127" y="256" text-anchor="middle" fill="#c4b5fd">Android / AOSP</text>
+
+      <rect x="200" y="238" width="126" height="28" rx="7" fill="#0f2420" stroke="#10b981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="263" y="256" text-anchor="middle" fill="#6ee7b7">Root &amp; Kernels</text>
+
+      <rect x="336" y="238" width="106" height="28" rx="7" fill="#161f2e" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="389" y="256" text-anchor="middle" fill="#7dd3fc">PC Systems</text>
+
+      <rect x="452" y="238" width="126" height="28" rx="7" fill="#1f1829" stroke="#c084fc" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="515" y="256" text-anchor="middle" fill="#e9d5ff">AI Automation</text>
+    </g>
+
+    <!-- Right Architectural Graphic (System Ecosystem Card) -->
+    <g transform="translate(744, 34)">
+      <!-- Glass Container -->
+      <rect x="0" y="0" width="396" height="232" rx="14" fill="#161b22" fill-opacity="0.82" stroke="url(#cardStroke)" stroke-width="1.2"/>
+
+      <!-- Window Header Dots -->
+      <circle cx="22" cy="21" r="4.5" fill="#f87171" fill-opacity="0.85"/>
+      <circle cx="38" cy="21" r="4.5" fill="#fbbf24" fill-opacity="0.85"/>
+      <circle cx="54" cy="21" r="4.5" fill="#34d399" fill-opacity="0.85"/>
+      <text x="74" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" fill="#8b949e">shovon@system — stack.json</text>
+      <line x1="0" y1="39" x2="396" y2="39" stroke="#30363d" stroke-width="1"/>
+
+      <!-- Code / System Spec Preview (tspan for exact cross-OS alignment) -->
+      <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12.5">
+        <text x="22" y="66" fill="#8b949e">{</text>
+
+        <text x="38" y="90">
+          <tspan fill="#a78bfa">"mobile"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#6ee7b7">"Rooting, Custom ROMs, Kotlin"</tspan><tspan fill="#8b949e">,</tspan>
+        </text>
+
+        <text x="38" y="114">
+          <tspan fill="#a78bfa">"hardware"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#7dd3fc">"Custom PC, Linux &amp; Tuning"</tspan><tspan fill="#8b949e">,</tspan>
+        </text>
+
+        <text x="38" y="138">
+          <tspan fill="#a78bfa">"ai"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#fcd34d">"LLMs, Whisper, Smart Agents"</tspan><tspan fill="#8b949e">,</tspan>
+        </text>
+
+        <text x="38" y="162">
+          <tspan fill="#a78bfa">"focus"</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#f0f6fc">"Self-Hosted Automation"</tspan>
+        </text>
+
+        <text x="22" y="186" fill="#8b949e">}</text>
+      </g>
+
+      <!-- Subtle bottom telemetry bar -->
+      <line x1="22" y1="201" x2="374" y2="201" stroke="#30363d" stroke-width="1" stroke-dasharray="3 3"/>
+      <circle cx="27" cy="216" r="3.2" fill="#34d399"/>
+      <text x="38" y="219.5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#8b949e" letter-spacing="0.2">ONLINE · BOOTLOADER UNLOCKED · AUTOMATION ACTIVE</text>
+    </g>
+
+    <!-- Outer Border -->
+    <rect x="0.5" y="0.5" width="1199" height="299" rx="15.5" ry="15.5" fill="none" stroke="#30363d" stroke-width="1"/>
+  </g>
+</svg>
