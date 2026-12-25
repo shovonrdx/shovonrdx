@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-francisrozarioshovon--cell-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/francisrozarioshovon-cell)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-shovonrdx-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shovonrdx)
 [![Location](https://img.shields.io/badge/Location-Dhaka%2C%20Bangladesh-059669?style=flat-square&logo=googlemaps&logoColor=white)](#)
 [![Focus](https://img.shields.io/badge/Focus-Android%20%E2%80%A2%20PC%20%E2%80%A2%20AI%20Automation-7c3aed?style=flat-square)](#core-focus)
 
@@ -55,7 +55,7 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
   <tr>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/francisrozarioshovon-cell/OpenStoreManager">OpenStore Manager</a>
+        <a href="https://github.com/shovonrdx/OpenStoreManager">OpenStore Manager</a>
       </h3>
       <p>
         <strong>Non-root Shizuku FOSS app replacer, hardware telemetry, Private DNS switcher &amp; AI Safe-Debloat utility for Android.</strong>
@@ -71,14 +71,14 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
         <img src="https://img.shields.io/badge/VirusTotal_v3-394EFF?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal v3" />
       </p>
       <p>
-        <a href="https://github.com/francisrozarioshovon-cell/OpenStoreManager"><strong>Repository &rarr;</strong></a>
+        <a href="https://github.com/shovonrdx/OpenStoreManager"><strong>Repository &rarr;</strong></a>
         &nbsp;&middot;&nbsp;
-        <a href="https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest"><strong>Latest APK (v1.0.0) &rarr;</strong></a>
+        <a href="https://github.com/shovonrdx/OpenStoreManager/releases/latest"><strong>Latest APK (v1.0.0) &rarr;</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>
-        <a href="https://github.com/francisrozarioshovon-cell/Allioyth">Allioyth</a>
+        <a href="https://github.com/shovonrdx/Allioyth">Allioyth</a>
       </h3>
       <p>
         <strong>Self-hosted native Android notification bridge, WhatsApp media forwarder &amp; Telegram remote control hub.</strong>
@@ -94,9 +94,9 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       </p>
       <p>
-        <a href="https://github.com/francisrozarioshovon-cell/Allioyth"><strong>Repository &rarr;</strong></a>
+        <a href="https://github.com/shovonrdx/Allioyth"><strong>Repository &rarr;</strong></a>
         &nbsp;&middot;&nbsp;
-        <a href="https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest"><strong>Latest APK (v1.4.2) &rarr;</strong></a>
+        <a href="https://github.com/shovonrdx/Allioyth/releases/latest"><strong>Latest APK (v1.4.2) &rarr;</strong></a>
       </p>
     </td>
   </tr>
@@ -142,23 +142,23 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=francisrozarioshovon-cell&show_icons=true&hide_rank=true&bg_color=0d1117&border_color=30363d&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=francisrozarioshovon-cell&show_icons=true&hide_rank=true&bg_color=ffffff&border_color=d0d7de&title_color=6d28d9&icon_color=059669&text_color=24292f">
-  <img height="170" alt="Shovon's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=francisrozarioshovon-cell&show_icons=true&hide_rank=true&bg_color=0d1117&border_color=30363d&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=shovonrdx&show_icons=true&hide_rank=true&bg_color=0d1117&border_color=30363d&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=shovonrdx&show_icons=true&hide_rank=true&bg_color=ffffff&border_color=d0d7de&title_color=6d28d9&icon_color=059669&text_color=24292f">
+  <img height="170" alt="Shovon's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=shovonrdx&show_icons=true&hide_rank=true&bg_color=0d1117&border_color=30363d&title_color=a78bfa&icon_color=34d399&text_color=c9d1d9" />
 </picture>
 &nbsp;
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=francisrozarioshovon-cell&layout=compact&bg_color=0d1117&border_color=30363d&title_color=a78bfa&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=francisrozarioshovon-cell&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=6d28d9&text_color=24292f">
-  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=francisrozarioshovon-cell&layout=compact&bg_color=0d1117&border_color=30363d&title_color=a78bfa&text_color=c9d1d9" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shovonrdx&layout=compact&bg_color=0d1117&border_color=30363d&title_color=a78bfa&text_color=c9d1d9">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=shovonrdx&layout=compact&bg_color=ffffff&border_color=d0d7de&title_color=6d28d9&text_color=24292f">
+  <img height="170" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shovonrdx&layout=compact&bg_color=0d1117&border_color=30363d&title_color=a78bfa&text_color=c9d1d9" />
 </picture>
 
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=francisrozarioshovon-cell&background=0d1117&border=30363d&ring=7c3aed&fire=34d399&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=francisrozarioshovon-cell&background=ffffff&border=d0d7de&ring=6d28d9&fire=059669&currStreakLabel=6d28d9&sideLabels=24292f&currStreakNum=0f172a&sideNums=0f172a&dates=57606a">
-  <img height="170" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=francisrozarioshovon-cell&background=0d1117&border=30363d&ring=7c3aed&fire=34d399&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=shovonrdx&background=0d1117&border=30363d&ring=7c3aed&fire=34d399&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=shovonrdx&background=ffffff&border=d0d7de&ring=6d28d9&fire=059669&currStreakLabel=6d28d9&sideLabels=24292f&currStreakNum=0f172a&sideNums=0f172a&dates=57606a">
+  <img height="170" alt="GitHub Streak" src="https://streak-stats.demolab.com?user=shovonrdx&background=0d1117&border=30363d&ring=7c3aed&fire=34d399&currStreakLabel=a78bfa&sideLabels=c9d1d9&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=8b949e" />
 </picture>
 
 </div>
