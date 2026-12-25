@@ -49,11 +49,34 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
 
 ---
 
-### Featured Project
+### Featured Projects
 
 <table>
   <tr>
-    <td>
+    <td width="50%" valign="top">
+      <h3>
+        <a href="https://github.com/francisrozarioshovon-cell/OpenStoreManager">OpenStore Manager</a>
+      </h3>
+      <p>
+        <strong>Non-root Shizuku FOSS app replacer, hardware telemetry, Private DNS switcher &amp; AI Safe-Debloat utility for Android.</strong>
+      </p>
+      <p>
+        Built with <strong>Kotlin</strong> and <strong>Jetpack Compose (Material 3)</strong>. Replaces proprietary OEM bloatware with curated GitHub Release FOSS apps using SHA-256 + <strong>VirusTotal v3</strong> verification, silent <strong>Shizuku</strong> (<code>UID 2000</code>) installs, a hardcoded <code>BootloopGuard</code>, and a <strong>Gemini AI</strong> Safe-Debloat Advisor.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin_2.0-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin 2.0" />
+        <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
+        <img src="https://img.shields.io/badge/Shizuku-111827?style=flat-square&logo=android&logoColor=3DDC84" alt="Shizuku" />
+        <img src="https://img.shields.io/badge/Gemini_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI" />
+        <img src="https://img.shields.io/badge/VirusTotal_v3-394EFF?style=flat-square&logo=virustotal&logoColor=white" alt="VirusTotal v3" />
+      </p>
+      <p>
+        <a href="https://github.com/francisrozarioshovon-cell/OpenStoreManager"><strong>Repository &rarr;</strong></a>
+        &nbsp;&middot;&nbsp;
+        <a href="https://github.com/francisrozarioshovon-cell/OpenStoreManager/releases/latest"><strong>Latest APK (v1.0.0) &rarr;</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h3>
         <a href="https://github.com/francisrozarioshovon-cell/Allioyth">Allioyth</a>
       </h3>
@@ -61,19 +84,19 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
         <strong>Self-hosted native Android notification bridge, WhatsApp media forwarder &amp; Telegram remote control hub.</strong>
       </p>
       <p>
-        Built in native <strong>Kotlin</strong> to turn a secondary Android phone into a direct, private Telegram relay — forwarding OTPs, calls, and WhatsApp voice notes/media with optional <strong>Groq Whisper</strong> &amp; <strong>Gemini Flash</strong> Bangla/English transcription and translation, inline <code>RemoteInput</code> replies, and an encrypted local vault. Zero cloud relay and zero root required.
+        Built in native <strong>Kotlin</strong> to turn a secondary Android phone into a direct, private Telegram relay — forwarding OTPs, calls, and WhatsApp voice notes/media with optional <strong>Groq Whisper</strong> &amp; <strong>Gemini Flash</strong> Bangla/English transcription and translation, inline <code>RemoteInput</code> replies, and an encrypted vault.
       </p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
         <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android" />
         <img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot API" />
-        <img src="https://img.shields.io/badge/Gemini_%26_Whisper_AI-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini & Whisper AI" />
+        <img src="https://img.shields.io/badge/Gemini_%26_Whisper-4285F4?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini & Whisper" />
         <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
       </p>
       <p>
-        <a href="https://github.com/francisrozarioshovon-cell/Allioyth"><strong>View Repository &rarr;</strong></a>
+        <a href="https://github.com/francisrozarioshovon-cell/Allioyth"><strong>Repository &rarr;</strong></a>
         &nbsp;&middot;&nbsp;
-        <a href="https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest"><strong>Latest Release &rarr;</strong></a>
+        <a href="https://github.com/francisrozarioshovon-cell/Allioyth/releases/latest"><strong>Latest APK (v1.4.2) &rarr;</strong></a>
       </p>
     </td>
   </tr>
@@ -87,6 +110,8 @@ Hi, I'm **Shovon** — a systems tinkerer and builder based in **Dhaka, Banglade
 
 ![Android](https://img.shields.io/badge/Android-161b22?style=flat-square&logo=android&logoColor=3DDC84)
 ![Kotlin](https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161b22?style=flat-square&logo=jetpackcompose&logoColor=4285F4)
+![Shizuku](https://img.shields.io/badge/Shizuku-161b22?style=flat-square&logo=android&logoColor=FACC15)
 ![Magisk](https://img.shields.io/badge/Magisk-161b22?style=flat-square&logo=magisk&logoColor=00AF9C)
 ![KernelSU](https://img.shields.io/badge/KernelSU-161b22?style=flat-square&logo=linux&logoColor=FCC624)
 ![Custom ROMs](https://img.shields.io/badge/AOSP_%2F_Custom_ROMs-161b22?style=flat-square&logo=lineageos&logoColor=167C80)
